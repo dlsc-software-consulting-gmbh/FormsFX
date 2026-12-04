@@ -1,3 +1,5 @@
+![FormsFX banner](banner.png)
+
 [![JFXCentral](https://img.shields.io/badge/Find_me_on-JFXCentral-blue?logo=googlechrome&logoColor=white)](https://www.jfx-central.com/libraries/formsfx)
 
 # FormsFX
